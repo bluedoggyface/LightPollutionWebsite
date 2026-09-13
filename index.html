@@ -133,6 +133,42 @@
               text-align: center;
             }
 
+      .why-bolt-subtext {
+              position: absolute;
+              top: 108%;
+              left: 50%;
+              transform: translateX(-50%);
+              color: rgba(255,255,255,0.92);
+              font-family: 'Inter', Arial, sans-serif;
+              font-weight: 400;
+              font-size: 0.74rem;
+              text-shadow: 0 2px 4px rgba(0,0,0,0.45);
+              pointer-events: none;
+              white-space: normal;
+              width: 170px;
+              max-width: 170px;
+              z-index: 2;
+              text-align: center;
+            }
+
+      .why-telescope-subtext {
+              position: absolute;
+              top: 105%;
+              right: -2.5%;
+              transform: translateX(0);
+              color: rgba(255,255,255,0.92);
+              font-family: 'Inter', Arial, sans-serif;
+              font-weight: 400;
+              font-size: 0.74rem;
+              text-shadow: 0 2px 4px rgba(0,0,0,0.45);
+              pointer-events: none;
+              white-space: normal;
+              width: 170px;
+              max-width: 170px;
+              z-index: 2;
+              text-align: center;
+            }
+
       @media (max-width: 600px) {
         .why-bolt-wrap { right: 50%; top: 12%; }
         .why-bolt { width: 44px; transform: rotate(12deg); }
@@ -142,6 +178,7 @@
           .why-heart-label { font-size: 0.78rem; top: 52%; right: 72%; }
           .why-heart-subtext { font-size: 0.68rem; top: 56%; right: 72%; }
           .why-bolt-label { font-size: 0.78rem; }
+          .why-bolt-subtext { font-size: 0.68rem; top: 92%; right: 50%; max-width: 280px; }
         .why-telescope-wrap { right: 48%; top: 32%; }
         .why-telescope { width: 80px; }
         .why-telescope-label { font-size: 0.78rem; margin-top: -0.17rem; }
@@ -546,6 +583,7 @@
         <path d="M44 8 L16 54 L44 54 L36 92 L84 34 L50 40 L62 8 Z" />
       </svg>
       <div class="why-bolt-label">Wastes Energy</div>
+      <div class="why-bolt-subtext">Most artificial lighting is directed straight into the night sky, instead of areas where it is needed. Overly bright or poorly aimed lights facilitate this waste of electricity, in turn damaging the surrounding environment.</div>
     </div>
     <svg class="why-heart" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
       <path d="M50 78 C24 56 16 40 30 30 C40 22 50 36 50 36 C50 36 60 22 70 30 C84 42 76 58 50 78 Z" />
@@ -555,6 +593,7 @@
     <div class="why-telescope-wrap">
       <img src="images/telescope.png" alt="Telescope" class="why-telescope">
       <div class="why-telescope-label">Hides the Stars</div>
+      <div class="why-telescope-subtext">Artifical lighting that shines into the atmosphere scatters off particles, spreading a bright glow across the night sky. This makes it more difficult to observe stars, planets, or other celestial objects.</div>
     </div>
     <svg class="why-star" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
       <path d="M50 10 L61 38 L92 38 L66 58 L76 90 L50 72 L24 90 L34 58 L8 38 L39 38 Z" />
